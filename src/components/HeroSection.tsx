@@ -84,12 +84,12 @@ export const HeroSection = () => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8, delay: 0.4 }}
       >
-        {/* Placeholder profile picture - replace with actual image */}
-        <div
-          className="w-20 h-20 rounded-full bg-gradient-to-br from-[var(--accent)] to-[var(--violet)] flex items-center justify-center font-display text-white text-lg font-bold"
-        >
-          {name.split(' ')[0][0]}{name.split(' ')[name.split(' ').length - 1][0]}
-        </div>
+        {/* Profile picture */}
+        <img
+          src="/profile.jpeg"
+          alt={name}
+          className="w-20 h-20 rounded-full object-cover border-2 border-[var(--accent)] shadow-[0_0_20px_rgba(59,130,246,0.4)]"
+        />
       </motion.div>
     </section>
   )

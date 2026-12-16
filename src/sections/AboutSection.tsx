@@ -56,14 +56,21 @@ export const AboutSection = () => {
             </div>
           </div>
 
-          {/* Profile visual placeholder - replace with actual photo */}
+          {/* Profile photo */}
           <div className="relative">
             <div
-              className="w-full max-w-md h-[400px] rounded-2xl overflow-hidden bg-gradient-to-br from-[var(--card)] via-[var(--darker)] to-[var(--border)] border border-[var(--border)] flex items-center justify-center"
+              className="w-full max-w-md h-[400px] rounded-2xl overflow-hidden bg-[var(--card)] border border-[var(--border)]"
             >
-              <div className="w-40 h-40 rounded-full bg-gradient-to-br from-[var(--accent)] to-[var(--violet)] flex items-center justify-center font-display text-white text-6xl font-bold shadow-[0_0_40px_rgba(59,130,246,0.4)]">
-                VS
-              </div>
+              <img
+                src="/profile.jpeg"
+                alt={portfolioData.name}
+                className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                loading="lazy"
+              />
+              {/* Gradient overlay */}
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-black/60 transparent"
+              />
             </div>
             <div
               className="absolute -inset-2 rounded-2xl opacity-0 hover:opacity-20 transition-opacity bg-gradient-to-br from-[var(--accent)] to-[var(--violet)] pointer-events-none"
