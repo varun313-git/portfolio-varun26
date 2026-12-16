@@ -86,7 +86,7 @@ export const HeroSection = () => {
       >
         {/* Profile picture */}
         <img
-          src="/profile.jpeg"
+          src="/var-portfolio.jpeg"
           alt={name}
           className="w-20 h-20 rounded-full object-cover border-2 border-[var(--accent)] shadow-[0_0_20px_rgba(59,130,246,0.4)]"
         />
