@@ -1,0 +1,58 @@
+/* Framer Motion global styles */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom properties for the color variables */
+:root {
+  --dark: #0a0a0f;
+  --darker: #05050a;
+  --card: #14141f;
+  --border: #2a2a3a;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --violet: #8b5cf6;
+  --cyan: #06d6a0;
+  --muted: #6b7280;
+  --muted-soft: #a3a3a3;
+  --glow: rgba(59, 130, 246, 0.4);
+}
+
+/* Safari transitions */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--darker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
