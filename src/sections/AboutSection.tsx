@@ -62,7 +62,7 @@ export const AboutSection = () => {
               className="w-full max-w-md h-[400px] rounded-2xl overflow-hidden bg-[var(--card)] border border-[var(--border)]"
             >
               <img
-                src="/var-portfolio.jpeg"
+                src="/VIMG.jpeg"
                 alt={portfolioData.name}
                 className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                 loading="lazy"
